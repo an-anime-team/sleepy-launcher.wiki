@@ -25,10 +25,10 @@ An example for the `global` game files is:
 }
 ```
 
-Then finally, generate a `.version` file in the **game directory** so that the launcher can pick up the game, with the current version (e.g. 2.2.0):
+Then finally, generate a `.version` file in the **game directory** so that the launcher can pick up the game, with the current version (e.g. 3.3.0):
 ```
 cd /path/to/game/files
-printf '\x02\x02\x00' > .version
+echo "3.3.0" > .version
 ```
 
 ## Failed to find game diff
